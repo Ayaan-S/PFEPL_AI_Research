@@ -1,0 +1,145 @@
+[
+ {
+  "id": "lidar",
+  "name": "LiDAR & point-cloud processing",
+  "short": "LiDAR",
+  "value": "Large reduction in manual classification hours on every corridor or slope survey; reusable across railway, highway and dam work.",
+  "ways": [
+   "Automate tiling, ground filtering (PDAL SMRF/CSF), DTM and contour generation with scripts; publish clouds in Potree.",
+   "Train a point-cloud segmentation model on PFEPL-labelled tiles plus public benchmarks; human review loop.",
+   "Production 3D deep-learning platform with active learning, multi-sensor fusion and change detection between epochs."
+  ]
+ },
+ {
+  "id": "river",
+  "name": "River linking & river analysis",
+  "short": "River linking",
+  "value": "Faster pre-feasibility for irrigation and water-transfer schemes; repeatable GIS products for government clients.",
+  "ways": [
+   "GEE water-occurrence maps and scripted DEM catchment delineation for every irrigation scheme.",
+   "Segmentation of channels and water bodies; ML runoff estimation; automated alignment comparison.",
+   "Coupled hydrological-hydraulic digital model of the linked system with ML surrogates for scenario testing."
+  ]
+ },
+ {
+  "id": "dam",
+  "name": "Dam rehabilitation & monitoring",
+  "short": "Dams",
+  "value": "Supports DRIP / Dam Safety Act 2021 inspection obligations; recurring monitoring service with state irrigation departments.",
+  "ways": [
+   "Digitise grout and instrument records; dashboards; LLM-assisted inspection report templates.",
+   "Crack / seepage detection on drone and gallery images; statistical-ML anomaly detection on instruments.",
+   "Dam digital twin linking 3D model, instruments, FE model and ML surrogates for real-time safety assessment."
+  ]
+ },
+ {
+  "id": "rockfall",
+  "name": "Rockfall protection",
+  "short": "Rockfall",
+  "value": "Turns one-time installation into a monitoring and maintenance service on expressways and tunnel approaches.",
+  "ways": [
+   "Drone photogrammetry of every slope; digital inspection forms with photos; GIS register of barriers.",
+   "Automated multi-epoch change detection and barrier-defect detection.",
+   "Real-time monitoring (radar / camera / sensors) with ML event detection and alerting to road operators."
+  ]
+ },
+ {
+  "id": "landslide",
+  "name": "Landslide mitigation",
+  "short": "Landslides",
+  "value": "Strong fit with highway, BRO and PWD clients; differentiates PFEPL from pure contractors.",
+  "ways": [
+   "GIS susceptibility with published weights and public layers; monsoon image comparison in GEE.",
+   "ML susceptibility models and U-Net landslide mapping for corridors PFEPL works on.",
+   "Operational early-warning combining InSAR, rainfall forecasts, sensors and ML with physics-based stability."
+  ]
+ },
+ {
+  "id": "railway",
+  "name": "Railway projects",
+  "short": "Railways",
+  "value": "Repeatable product for Indian Railways divisions and rail corporations.",
+  "ways": [
+   "Structured digital asset forms and enterprise GIS; LLM checks for attribute consistency.",
+   "Object detection of railway assets from drone and video imagery.",
+   "Corridor digital twin with condition prediction and integration into railway maintenance systems."
+  ]
+ },
+ {
+  "id": "highway",
+  "name": "Highway & ghat-road projects",
+  "short": "Highways",
+  "value": "Adds O&M monitoring revenue on corridors where PFEPL already builds slope works.",
+  "ways": [
+   "Geo-tagged photo inspection app and dashboards.",
+   "Road and drain damage detection with YOLO fine-tuned on RDD2022 + local video.",
+   "Predictive maintenance combining condition, rainfall and traffic; integration with client asset systems."
+  ]
+ },
+ {
+  "id": "drone",
+  "name": "Drone surveys",
+  "short": "Drone survey",
+  "value": "Immediate time savings on every drone job; base layer for most other products.",
+  "ways": [
+   "Scripted processing; SAM-assisted digitising in QGIS; report templates.",
+   "Fine-tuned feature extraction and change detection models.",
+   "Drone survey intelligence platform with automatic QA, multi-epoch analytics and client portal."
+  ]
+ },
+ {
+  "id": "gis",
+  "name": "GIS mapping & enterprise GIS",
+  "short": "GIS mapping",
+  "value": "Strengthens the turnkey enterprise GIS offer; natural-language access is attractive for non-GIS officials.",
+  "ways": [
+   "LLM help for QGIS / SQL scripting; SAM-assisted digitising.",
+   "Text-to-SQL assistant over PostGIS; automated vectorisation of scanned maps.",
+   "Enterprise geospatial AI platform with live sensors, analytics and role-based access for government clients."
+  ]
+ },
+ {
+  "id": "geotech",
+  "name": "Geotechnical investigation",
+  "short": "Geotechnical",
+  "value": "Fast, consistent reports; the borehole archive becomes a company asset that improves future bids.",
+  "ways": [
+   "Digital logs and automated report generation from structured data.",
+   "ML / geostatistical interpolation of ground conditions with uncertainty.",
+   "Ground-model AI that combines boreholes, geophysics and terrain, linked to design tools (PLAXIS / GeoStudio)."
+  ]
+ },
+ {
+  "id": "construction",
+  "name": "Construction projects (EPC, piling, grouting)",
+  "short": "Construction",
+  "value": "Management visibility across many concurrent sites; fewer reporting hours.",
+  "ways": [
+   "Digital DPR forms, dashboards, LLM monthly report.",
+   "Image-based progress and defect detection.",
+   "4D construction digital twin linking schedule, BIM / 3D model and site data."
+  ]
+ },
+ {
+  "id": "water",
+  "name": "Water resources & flood forecasting",
+  "short": "Flood & water",
+  "value": "Adds analytical value to irrigation clients; links to dam monitoring product.",
+  "ways": [
+   "Dashboards of public rainfall and reservoir data for client schemes.",
+   "ML forecasting of levels / inflows and flood-susceptibility mapping.",
+   "Physics-informed hybrid forecasting coupled to HEC-RAS for operational use."
+  ]
+ },
+ {
+  "id": "documents",
+  "name": "Engineering documents, tenders & reports",
+  "short": "Documents",
+  "value": "Fastest return: saves hours on every tender and report; low hardware need.",
+  "ways": [
+   "LLM assistant for summarising tenders and drafting with templates (no confidential data to unapproved services).",
+   "Private RAG system over company archive with access control.",
+   "Multimodal engineering assistant reading drawings, tables and photos together."
+  ]
+ }
+]

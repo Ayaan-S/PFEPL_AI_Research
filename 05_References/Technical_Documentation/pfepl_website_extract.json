@@ -1,0 +1,353 @@
+{
+ "fetched_at": "2026-12-15",
+ "company": {
+  "name": "Pioneer Foundation Engineers Pvt. Ltd. (PFEPL)",
+  "tagline": "Engineering excellence defines us",
+  "about": "Mumbai-headquartered Indian engineering firm that says it has spent 32 years working in disaster mitigation and civil engineering. It offers turnkey work from assessment to maintenance across three lines: civil construction and rehabilitation (EPC for water resources, railroads and infrastructure, including dams, weirs, bridges and foundation/grouting), geohazard and disaster mitigation (rockfall barriers, slope stabilisation, debris-flow control, avalanche protection), and survey, GIS and geotechnical investigation (drone/aerial mapping, enterprise GIS, onshore/offshore drilling). Its stated mission is a safer, sustainable world through disaster mitigation rooted in India. Sectors listed include rail, highways, hydropower, irrigation, infrastructure and mining.",
+  "founded": "Not stated explicitly; home page says 'For 32 years' (no founding year given)",
+  "hq": "B2 508/509, Boomerang, Off. Chandivali Farm Road, Chandivali, Andheri East, Mumbai, Maharashtra - 400072",
+  "branch_office": "909, Tower - A, 9th Floor, I-Thum, Plot No. A - 40, Block A, Sector 62, GB Nagar, Noida, Uttar Pradesh - 201309",
+  "contact": {
+   "email": "info@pfepl.com",
+   "phones": [
+    "022 48011311",
+    "+91 22480 11311 (contact page)",
+    "+91 90290 60824 (service page headers)"
+   ]
+  },
+  "certifications": [
+   "'Globally Certified Standards' (generic claim on services page, no specific standard named)",
+   "High-energy absorption barriers (10000 KJ) described as 'ETA & FOEN certified'",
+   "Workforce 'certified by IRATA'"
+  ],
+  "clients_mentioned": [
+   "Bhatsa Dam Management Division, Bhatsanagar",
+   "Palghar Irrigation Division, Manor",
+   "National Highway Division Thane",
+   "Maharashtra State Road Development Corporation (MSRDC)",
+   "Chief Engineer Project Yojak",
+   "P.W. (Roads), Directorate, Government of West Bengal",
+   "Thane Minor Irrigation Division, Kalwa Thane",
+   "Maharashtra Rail Infrastructure Development Corporation Ltd",
+   "Northern Railway, Firozpur"
+  ],
+  "stats_mentioned": [
+   "32 years (of operation in disaster mitigation & civil engineering)",
+   "100k+ Sq. Mt. of area protected",
+   "3,700+ Running Mts. of rockfall barriers installed",
+   "400+ Projects completed across India",
+   "100k+ Running Mts. of drill & rock anchors installed",
+   "Approach bridges with spans up to 24 meters",
+   "High-energy absorption barriers of 10000 KJ"
+  ],
+  "sectors_listed": [
+   "Railroad, Highway & Transport",
+   "Hydropower & Renewable Energy",
+   "Infrastructure & Asset Management",
+   "Water Resource & Irrigation",
+   "Geo-hazard & Environmental Engineering",
+   "Mining & Exploration"
+  ],
+  "source_urls": [
+   "https://pioneerfoundationengineers.com/",
+   "https://pioneerfoundationengineers.com/our-services",
+   "https://pioneerfoundationengineers.com/projects",
+   "https://pioneerfoundationengineers.com/contact-us"
+  ]
+ },
+ "services": [
+  {
+   "name": "Turnkey EPC / Engineering Procurement & Commissioning",
+   "category": "Civil Construction & Rehabilitation",
+   "summary": "End-to-end project delivery from inception to completion for water-resources, railroad and infrastructure works, including construction of civil structures, bridges, weirs and tunnels, and dam construction, repair and maintenance.",
+   "technologies_or_equipment_mentioned": [],
+   "data_collected": [],
+   "url": "https://pioneerfoundationengineers.com/our-services/civil-construction-rehabilitation-and-water-resources-solutions"
+  },
+  {
+   "name": "Structural Rehabilitation Solutions",
+   "category": "Civil Construction & Rehabilitation",
+   "summary": "Rehabilitation and strengthening of ageing or damaged structures focused on safety, stability and compliance; structural strengthening methods named are pointing and guniting.",
+   "technologies_or_equipment_mentioned": [
+    "Pointing",
+    "Guniting"
+   ],
+   "data_collected": [],
+   "url": "https://pioneerfoundationengineers.com/our-services/civil-construction-rehabilitation-and-water-resources-solutions"
+  },
+  {
+   "name": "Water Retaining Structures",
+   "category": "Civil Construction & Rehabilitation",
+   "summary": "Design, construction and maintenance of dams, reservoirs, aqueducts and storage tanks for water management; also approach bridges with spans up to 24 m.",
+   "technologies_or_equipment_mentioned": [],
+   "data_collected": [],
+   "url": "https://pioneerfoundationengineers.com/our-services/civil-construction-rehabilitation-and-water-resources-solutions"
+  },
+  {
+   "name": "Foundation, Piling & Grouting Solutions",
+   "category": "Civil Construction & Rehabilitation",
+   "summary": "Foundation engineering for difficult ground conditions using conventional piling, micro-piling and grouting.",
+   "technologies_or_equipment_mentioned": [
+    "Micro-piling",
+    "Conventional piling",
+    "Grouting"
+   ],
+   "data_collected": [],
+   "url": "https://pioneerfoundationengineers.com/our-services/civil-construction-rehabilitation-and-water-resources-solutions"
+  },
+  {
+   "name": "Rockfall Protection",
+   "category": "Geohazard & Disaster Mitigation",
+   "summary": "Systems to prevent and control falling rock using barriers, nets, reinforced slopes, drapery, attenuators/canopies, retaining walls/galleries, grouted anchoring for active stabilisation and shotcrete surface treatment.",
+   "technologies_or_equipment_mentioned": [
+    "Rockfall barriers & fences",
+    "High-energy absorption barriers (10000 KJ, ETA & FOEN certified)",
+    "Attenuators & canopies",
+    "Drapery systems",
+    "Retaining walls, galleries & protection structures",
+    "Anchoring with grouting",
+    "Shotcreting",
+    "Specialized / customizable drill rigs"
+   ],
+   "data_collected": [],
+   "url": "https://pioneerfoundationengineers.com/our-services/geohazard-disaster-mitigation-rockfall-landslide-and-debris-flow-management-solutions"
+  },
+  {
+   "name": "Landslide & Slope Stability Solutions",
+   "category": "Geohazard & Disaster Mitigation",
+   "summary": "Slope-failure prevention via high-tensile steel wire mesh, anchoring and piling, erosion control and hydroseeding, reinforced-earth/RE and gabion walls, geosynthetics and mats, and surface-runoff and drainage design.",
+   "technologies_or_equipment_mentioned": [
+    "High-tensile steel wire mesh",
+    "Anchoring",
+    "Piling",
+    "Hydroseeding / re-vegetation",
+    "Reinforced Earth / RE walls",
+    "Gabion walls",
+    "Geosynthetics, geonets, 2D/3D mats & membranes",
+    "Drainage design"
+   ],
+   "data_collected": [],
+   "url": "https://pioneerfoundationengineers.com/our-services/geohazard-disaster-mitigation-rockfall-landslide-and-debris-flow-management-solutions"
+  },
+  {
+   "name": "Debris Flow Management",
+   "category": "Geohazard & Disaster Mitigation",
+   "summary": "Control and redirection of fast-moving sediment and water using debris-flow and ring-net barriers, channels, retention basins, and debris-control dams and nets.",
+   "technologies_or_equipment_mentioned": [
+    "Debris flow barriers",
+    "Ring net barriers",
+    "Debris control dams & nets",
+    "Retention basins / channels"
+   ],
+   "data_collected": [],
+   "url": "https://pioneerfoundationengineers.com/our-services/geohazard-disaster-mitigation-rockfall-landslide-and-debris-flow-management-solutions"
+  },
+  {
+   "name": "Survey & GIS Mapping Solutions",
+   "category": "Survey, GIS & Geotechnical Investigation",
+   "summary": "Spatial data capture for land, infrastructure and environmental planning: topographic surveys, 3D GIS mapping, aerial/drone mapping, UAV monitoring, remote sensing and geospatial analysis; also cadastral, land-parcel, railroad-alignment and bathymetric surveys and boundary demarcation with control points.",
+   "technologies_or_equipment_mentioned": [
+    "Drones / UAVs",
+    "Aerial mapping",
+    "Remote sensing",
+    "3D GIS mapping"
+   ],
+   "data_collected": [
+    "Topographic data",
+    "Spatial and non-spatial data",
+    "Land parcel / cadastral data",
+    "Railroad alignment",
+    "Bathymetric data",
+    "Boundary demarcation / control points for aerial mapping"
+   ],
+   "url": "https://pioneerfoundationengineers.com/our-services/survey-gis-and-geotechnical-investigation-services"
+  },
+  {
+   "name": "Turnkey Enterprise GIS Solutions",
+   "category": "Survey, GIS & Geotechnical Investigation",
+   "summary": "Enterprise GIS covering custom GIS platform development, data integration, enterprise-level data management and real-time GIS applications for decision-making.",
+   "technologies_or_equipment_mentioned": [
+    "Custom GIS platforms",
+    "Real-time GIS applications"
+   ],
+   "data_collected": [
+    "Integrated enterprise spatial data"
+   ],
+   "url": "https://pioneerfoundationengineers.com/our-services/survey-gis-and-geotechnical-investigation-services"
+  },
+  {
+   "name": "Geotechnical Investigation & Subsoil Exploration",
+   "category": "Survey, GIS & Geotechnical Investigation",
+   "summary": "Assessment of soil, rock and groundwater conditions for foundation design: onshore and offshore geotechnical drilling, subsoil investigation and foundation engineering, geological studies, slope stability and rockfall assessment.",
+   "technologies_or_equipment_mentioned": [
+    "Onshore & offshore drilling"
+   ],
+   "data_collected": [
+    "Soil, rock and groundwater conditions",
+    "Geological / slope stability / rockfall assessment data"
+   ],
+   "url": "https://pioneerfoundationengineers.com/our-services/survey-gis-and-geotechnical-investigation-services"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Bhatsa Masonry Dam",
+   "client": "Bhatsa Dam Management Division, Bhatsanagar",
+   "location": "Bhatsa Dam, Bhatasanagar, Thane",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated (status: Completed)",
+   "service_category": "Civil Construction & Rehabilitation",
+   "scope_summary": "Drilling and grouting of the masonry dam, including the inspection gallery and high-level gallery, to improve structural integrity and seepage control and strengthen the foundation against hydrostatic pressure.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects/bhatsa-masonry-dam"
+  },
+  {
+   "name": "Dhamani Masonary Dam - Rehabilitation and Strengthening for Dam Safety",
+   "client": "Palghar Irrigation Division, Manor",
+   "location": "Vikramgad, Palghar",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated (status: Completed)",
+   "service_category": "Civil Construction & Rehabilitation",
+   "scope_summary": "Rehabilitation and strengthening of the masonry dam: structural repairs, seepage control and modernised monitoring systems for long-term dam safety and water management.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects/dhamani-masonary-dam"
+  },
+  {
+   "name": "Construction of K.T. Weir cum Bridge, Ghol Village",
+   "client": "Not stated (page lists 'Palghar Taluka')",
+   "location": "Near Village Ghol, Palghar Taluka",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated (status: Completed)",
+   "service_category": "Civil Construction & Rehabilitation",
+   "scope_summary": "Built a combined K.T. weir and bridge structure to regulate water flow, support irrigation and provide road access for local communities.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects/ghol"
+  },
+  {
+   "name": "Malshej Ghat - Slope Protection & Safety Measures",
+   "client": "National Highway Division Thane",
+   "location": "Malshej Ghat",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated (status: Completed)",
+   "service_category": "Geohazard & Disaster Mitigation",
+   "scope_summary": "Design and execution of protective measures on a landslide-prone highway ghat: retaining/breast walls, soil stabilisation, improved drainage, plus construction and procurement of tourist spots near the waterfall area.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects/malshej-ghat"
+  },
+  {
+   "name": "Mumbai-Pune Expressway - Rockfall Mitigation",
+   "client": "Maharashtra State Road Development Corporation (MSRDC)",
+   "location": "Mumbai-Pune Express Highway",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated (status: Completed)",
+   "service_category": "Geohazard & Disaster Mitigation",
+   "scope_summary": "Design and execution of rockfall mitigation and additional mitigation works: gabion walls, slope stabilisation and catch-water drain construction.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects/mum-pune-borghat"
+  },
+  {
+   "name": "Atal Tunnel (Project Yojak) - Slope Stabilization & Avalanche Protection",
+   "client": "Chief Engineer Project Yojak",
+   "location": "Approach Road to South Portal (ARSP), Rohtang / Atal Tunnel",
+   "state": "Himachal Pradesh",
+   "year_or_period": "Not stated (status: Completed)",
+   "service_category": "Geohazard & Disaster Mitigation",
+   "scope_summary": "Rockfall mitigation, slope stabilisation and avalanche protection on the tunnel's south-portal approach road using protective barriers, reinforced slopes and controlled drainage for year-round connectivity.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects/rohtang-tunnel"
+  },
+  {
+   "name": "Tindharia, Darjeeling - Rehabilitation of Landslide Locations with Slope Protection & Drainage Improvement",
+   "client": "P.W. (Roads), Directorate, Government of West Bengal",
+   "location": "Tindharia, Darjeeling District",
+   "state": "West Bengal",
+   "year_or_period": "Not stated (status: Completed)",
+   "service_category": "Geohazard & Disaster Mitigation",
+   "scope_summary": "Rehabilitation of landslide-affected sites through slope protection, erosion prevention and drainage improvement to protect communities and transport routes.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects/tindharia"
+  },
+  {
+   "name": "Nandore Minor Irrigation Scheme",
+   "client": "Thane Minor Irrigation Division, Kalwa Thane",
+   "location": "Palghar Taluka",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated",
+   "service_category": "Survey, GIS & Geotechnical Investigation",
+   "scope_summary": "Listed under 'Survey & Investigation Projects'; no further detail or dedicated page.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects"
+  },
+  {
+   "name": "Ucholi Karand Minor Irrigation Scheme",
+   "client": "Thane Minor Irrigation Division, Kalwa Thane",
+   "location": "Palghar Taluka",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated",
+   "service_category": "Survey, GIS & Geotechnical Investigation",
+   "scope_summary": "Listed under 'Survey & Investigation Projects'; no further detail or dedicated page.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects"
+  },
+  {
+   "name": "Karand Minor Irrigation Scheme",
+   "client": "Thane Minor Irrigation Division, Kalwa Thane",
+   "location": "Ambernath Taluka",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated",
+   "service_category": "Survey, GIS & Geotechnical Investigation",
+   "scope_summary": "Listed under 'Survey & Investigation Projects'; no further detail or dedicated page.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects"
+  },
+  {
+   "name": "Chimanewadi Minor Irrigation Scheme",
+   "client": "Thane Minor Irrigation Division, Kalwa Thane",
+   "location": "Ambernath Taluka",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated",
+   "service_category": "Survey, GIS & Geotechnical Investigation",
+   "scope_summary": "Listed under 'Survey & Investigation Projects'; no further detail or dedicated page.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects"
+  },
+  {
+   "name": "Geotechnical Report for ROBs and RUBs in lieu of LC gates, Central Railway Mumbai Section",
+   "client": "Maharashtra Rail Infrastructure Development Corporation Ltd",
+   "location": "Central Railway Mumbai Section",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated",
+   "service_category": "Survey, GIS & Geotechnical Investigation",
+   "scope_summary": "Geotechnical reporting for road-over-bridges and road-under-bridges replacing level-crossing gates. No dedicated page.",
+   "quantities_mentioned": "ROB at 4 locations and RUB at 2 locations",
+   "url": "https://pioneerfoundationengineers.com/projects"
+  },
+  {
+   "name": "Aerial Survey & Aerial Videography for LC gates",
+   "client": "Maharashtra Rail Infrastructure Development Corporation Ltd",
+   "location": "Maharashtra (unspecified)",
+   "state": "Maharashtra",
+   "year_or_period": "Not stated",
+   "service_category": "Survey, GIS & Geotechnical Investigation",
+   "scope_summary": "Aerial survey and aerial videography of railway level-crossing gates. No dedicated page.",
+   "quantities_mentioned": "10 LC gates",
+   "url": "https://pioneerfoundationengineers.com/projects"
+  },
+  {
+   "name": "GIS Mapping of Indian Railway Assets, Firozpur Division",
+   "client": "Northern Railway, Firozpur",
+   "location": "Firozpur Division (Northern Railway)",
+   "state": "Not stated (Firozpur is in Punjab; site does not name the state)",
+   "year_or_period": "Not stated",
+   "service_category": "Survey, GIS & Geotechnical Investigation",
+   "scope_summary": "GIS mapping of railway assets across the Firozpur Division. No dedicated page.",
+   "quantities_mentioned": "",
+   "url": "https://pioneerfoundationengineers.com/projects"
+  }
+ ],
+ "pages_failed": [
+  "https://pioneerfoundationengineers.com/about (404 - no About page exists)",
+  "https://pioneerfoundationengineers.com/about-us (404)"
+ ],
+ "notes": "Site is a Framer build; sitemap.xml lists exactly 14 URLs (home, services index, 3 service pages, contact, projects index, 7 project pages) and all were fetched successfully (HTTP 200). No pagination/'load more' found. Service-page nav shows an 'About Us' label but it has no link; /about and /about-us return 404. No project gives a year/date or contract value; all 7 detailed projects are marked 'Completed'. Home page features Bhatsa and Atal Tunnel; home describes Bhatsa scope as 'Drilling and Grouting work of Bhatsa Masonry Dam, Inspection gallery & high Level Gallery'. Equipment/tech mentioned: 'Customizable Drill Rigs' / 'specialized drill rigs', drones/UAVs for aerial mapping and UAV monitoring, high-energy absorption barriers (10000 KJ, ETA & FOEN certified), IRATA-certified (rope-access) workforce, onshore & offshore geotechnical drilling. NOT mentioned anywhere: LiDAR, laser scanners, DGPS/total stations, specific software (ArcGIS/QGIS etc.), ISO certifications, founding year, named product suppliers. Services index page has a duplicated 'Drapery Systems' item under Survey/GIS mapping (likely a site copy error). Typos on site preserved in names: 'Masonary', 'Wier', 'approch Road to South Poratal', 'Assests'. Three different phone numbers appear across pages. Services overview copy says it is 'supported by leading experts in geotechnical and tunnel engineering'."
+}
